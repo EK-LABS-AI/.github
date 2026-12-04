@@ -14,7 +14,7 @@ creating lighter, faster, and radically more efficient models for everyone, ever
 
 <br>
 
-[**Hugging Face**](https://huggingface.co/ek-labsa) &nbsp;·&nbsp; [**GitHub**](https://github.com/EK-LABS-AI)
+[**Website**](https://ek-labs-ai.github.io) &nbsp;·&nbsp; [**Hugging Face**](https://huggingface.co/ek-labsa) &nbsp;·&nbsp; [**GitHub**](https://github.com/EK-LABS-AI)
 
 </div>
 
