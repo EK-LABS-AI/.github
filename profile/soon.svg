@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="120" viewBox="0 0 440 120" role="img" aria-label="Soon.">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.25" stop-color="#8a8a90"/>
+      <stop offset="1" stop-color="#bdbdc4"/>
+    </linearGradient>
+  </defs>
+  <text x="220" y="92" text-anchor="middle" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="96" font-weight="650" letter-spacing="-5" fill="url(#g)">Soon.</text>
+</svg>
